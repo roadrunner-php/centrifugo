@@ -33,12 +33,12 @@ final class Subscribe extends AbstractRequest
 
     /**
      * @param SubscribeResponse $response
-     * @psalm-suppress MoreSpecificImplementedParamType
+     * @psalm-suppress MoreSpecificImplementedParamType Each request accepts only its own response type
      */
     #[\Override]
     public function respond(ResponseInterface $response): void
     {
-        /** @psalm-suppress RedundantConditionGivenDocblockType */
+        /** @psalm-suppress RedundantConditionGivenDocblockType PHP does not enforce the narrowed @param type */
         \assert($response instanceof SubscribeResponse);
 
         $result = $this->mapResponse($response);

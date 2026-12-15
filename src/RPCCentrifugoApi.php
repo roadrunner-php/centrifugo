@@ -269,16 +269,12 @@ final class RPCCentrifugoApi implements CentrifugoApiInterface
     /**
      * Make an RPC call to the Centrifugo server.
      *
-     * @template T of object
+     * @template T of ResponseDTO
      * @param non-empty-string $method
      * @param RequestDTO $request
      * @param class-string<T> $responseClass
      * @return T
      * @throws CentrifugoApiResponseException
-     *
-     * @psalm-suppress MixedInferredReturnType
-     * @psalm-suppress MismatchingDocblockReturnType
-     * @psalm-suppress RedundantConditionGivenDocblockType
      */
     private function call(string $method, Message $request, string $responseClass): Message
     {

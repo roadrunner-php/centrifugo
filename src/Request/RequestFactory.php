@@ -25,7 +25,7 @@ final class RequestFactory
      * Create a request Payload object.
      * @throws \JsonException
      * @throws InvalidRequestTypeException
-     * @psalm-suppress InternalProperty
+     * @psalm-suppress InternalProperty The worker API hands out the @internal Spiral\RoadRunner\Payload
      */
     public function createFromPayload(WorkerPayload $payload): RequestInterface
     {
@@ -212,7 +212,7 @@ final class RequestFactory
      * @param non-empty-string $body
      * @return T
      *
-     * @psalm-suppress UnsafeInstantiation
+     * @psalm-suppress UnsafeInstantiation Generated protobuf messages share the optional-array constructor
      */
     private function unmarshalRequestBody(string $class, string $body): Message
     {

@@ -20,7 +20,7 @@ final class Disconnect
         public readonly string $reason,
         bool $reconnect = false,
     ) {
-        /** @psalm-suppress DeprecatedProperty */
+        /** @psalm-suppress DeprecatedProperty Kept populated until its removal in v3.0.0 */
         $this->reconnect = $reconnect;
     }
 }

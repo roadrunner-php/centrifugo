@@ -17,7 +17,7 @@ final class CentrifugoWorker implements CentrifugoWorkerInterface
 
     /**
      * @throws \JsonException
-     * @psalm-suppress InternalProperty
+     * @psalm-suppress InternalProperty The worker API hands out the @internal Spiral\RoadRunner\Payload
      */
     #[\Override]
     public function waitRequest(): ?RequestInterface

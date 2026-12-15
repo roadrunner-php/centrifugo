@@ -81,8 +81,8 @@ abstract class AbstractRequest implements RequestInterface
 
     /**
      * @param ResponseDTO $response
-     * @psalm-suppress InternalClass
-     * @psalm-suppress InternalMethod
+     * @psalm-suppress InternalClass WorkerInterface::respond() takes the @internal Spiral\RoadRunner\Payload
+     * @psalm-suppress InternalMethod WorkerInterface::respond() takes the @internal Spiral\RoadRunner\Payload
      */
     protected function sendResponse(object $response): void
     {
