@@ -14,6 +14,7 @@
 
 [![Psalm Level](https://shepherd.dev/github/roadrunner-php/centrifugo/level.svg)](https://shepherd.dev/github/roadrunner-php/centrifugo)
 [![Type Coverage](https://shepherd.dev/github/roadrunner-php/centrifugo/coverage.svg)](https://shepherd.dev/github/roadrunner-php/centrifugo)
+[![Codecov](https://codecov.io/gh/roadrunner-php/centrifugo/branch/2.x/graph/badge.svg)](https://app.codecov.io/gh/roadrunner-php/centrifugo/tree/2.x)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Froadrunner-php%2Fcentrifugo%2F2.x)](https://dashboard.stryker-mutator.io/reports/github.com/roadrunner-php/centrifugo/2.x)
 
 </div>
@@ -168,8 +169,8 @@ while ($request = $centrifugoWorker->waitRequest()) {
                 // ...
             ));
 
-            // You can also disconnect connection
-            $request->disconnect(4500, 'Connection is not allowed.');
+            // Or disconnect the client instead: a request gets only one response
+            // $request->disconnect(4500, 'Connection is not allowed.');
         } catch (\Throwable $e) {
             $request->error($e->getCode(), $e->getMessage());
         }
@@ -184,8 +185,8 @@ while ($request = $centrifugoWorker->waitRequest()) {
                 // ...
             ));
 
-            // You can also disconnect connection
-            $request->disconnect(4500, 'Connection is not allowed.');
+            // Or disconnect the client instead: a request gets only one response
+            // $request->disconnect(4500, 'Connection is not allowed.');
         } catch (\Throwable $e) {
             $request->error($e->getCode(), $e->getMessage());
         }
