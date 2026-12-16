@@ -54,7 +54,7 @@
     "require": {
         "php": ">=8.2",
         "ext-json": "*",
-        "google/protobuf": "^3.7 || ^4.0 || ^5.0",
+        "google/protobuf": "^4.31.1 || ^5.34",
         "roadrunner/api-dto": "^2.1",
         "roadrunner/goridge": "^4.5",
         "roadrunner/roadrunner": "^3.0",
