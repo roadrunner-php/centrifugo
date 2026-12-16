@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.5.2](https://github.com/roadrunner-php/centrifugo/compare/2.5.1...2.5.2) (2026-12-16)
+
+
+### Documentation
+
+* add the Codecov badge and fix the response examples ([#40](https://github.com/roadrunner-php/centrifugo/issues/40)) ([732b1b2](https://github.com/roadrunner-php/centrifugo/commit/732b1b2180ee2af00643f5a1b5b64fa084145ed8))
+
+
+### Dependencies
+
+* require google/protobuf 4.31.1 ([#41](https://github.com/roadrunner-php/centrifugo/issues/41)) ([9059f80](https://github.com/roadrunner-php/centrifugo/commit/9059f80f5053e9d02730ff0d3900b693b7c247a8))
+
+
+### Code Refactoring
+
+* move Psalm to vendor-bin and upgrade to Psalm 7 ([#32](https://github.com/roadrunner-php/centrifugo/issues/32)) ([7501a88](https://github.com/roadrunner-php/centrifugo/commit/7501a88e03c50a227950b211a3c1b11e128583cd))
+
 ## [2.5.1](https://github.com/roadrunner-php/centrifugo/compare/2.5.0...2.5.1) (2026-10-19)
 
 
